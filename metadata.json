@@ -1,0 +1,7 @@
+{
+  "name": "DreamWeaver (Oneiric Mirror)",
+  "description": "A dual-core dream interpretation platform fusing modern psychology with traditional Chinese mysticism (Zhou Gong & I Ching).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
